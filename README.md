@@ -40,3 +40,4 @@ The password for all of them is `password123`.
 - **Nurse:** view appointments and patients, record vitals
 - **Admin:** add doctors and nurses, set visit fees, enable or disable their accounts, view appointments
 # HospitalManagement23
+# HospitalManagement23
